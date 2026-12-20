@@ -17,5 +17,5 @@ def get_settings() -> Settings:
     return Settings(
         rules_path=os.getenv("RULES_PATH", "rules/default_rules.json"),
         gemini_api_key=cleaned_key or None,
-        gemini_model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"),
+        gemini_model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"),
     )
