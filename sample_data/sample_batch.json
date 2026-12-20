@@ -1,0 +1,88 @@
+{
+  "records": [
+    {
+      "id": "TX-001",
+      "fecha": "2024-03-01",
+      "cliente": "Ana Torres",
+      "categoria": "Servicios",
+      "monto": 120
+    },
+    {
+      "id": "TX-002",
+      "fecha": "2024-03-02",
+      "cliente": "Luis Pérez",
+      "categoria": "Productos",
+      "monto": 150.5
+    },
+    {
+      "id": "TX-003",
+      "fecha": "2024-03-03",
+      "cliente": "María Gómez",
+      "categoria": "Servicios",
+      "monto": 99
+    },
+    {
+      "id": "TX-004",
+      "fecha": "2024-03-04",
+      "cliente": "Carlos Ruiz",
+      "categoria": "Productos",
+      "monto": 210
+    },
+    {
+      "id": "TX-005",
+      "fecha": "2024-03-05",
+      "cliente": "Elena Díaz",
+      "categoria": "Servicios",
+      "monto": 175
+    },
+    {
+      "id": "TX-006",
+      "fecha": "2024-03-06",
+      "cliente": "Jorge Salas",
+      "categoria": "Productos",
+      "monto": 130
+    },
+    {
+      "id": "TX-007",
+      "fecha": "2024-03-07",
+      "cliente": "Sofía Vega",
+      "categoria": "Servicios",
+      "monto": 188
+    },
+    {
+      "id": "TX-008",
+      "fecha": "2024-03-08",
+      "cliente": "Pedro Mora",
+      "categoria": "Productos",
+      "monto": 142
+    },
+    {
+      "id": "TX-009",
+      "fecha": "2024-03-09",
+      "cliente": "Laura Núñez",
+      "categoria": "Servicios",
+      "monto": 160
+    },
+    {
+      "id": "TX-010",
+      "fecha": "2024-03-10",
+      "cliente": "Diego Rojas",
+      "categoria": "Productos",
+      "monto": 205
+    },
+    {
+      "id": "TX-011",
+      "fecha": "2024-03-11",
+      "cliente": "Paula Ortiz",
+      "categoria": "Servicios",
+      "monto": 118
+    },
+    {
+      "id": "TX-012",
+      "fecha": "2024-03-12",
+      "cliente": "Andrés Silva",
+      "categoria": "Productos",
+      "monto": 177
+    }
+  ]
+}

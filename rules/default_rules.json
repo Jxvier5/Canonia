@@ -1,0 +1,48 @@
+{
+  "rules_version": "1.0.0",
+  "description": "Ruleset por defecto de Canonia: lotes de transacciones (id, fecha, cliente, categoria, monto).",
+
+  "dataset": {
+    "required_columns": ["id", "fecha", "cliente", "categoria", "monto"],
+    "id_column": "id"
+  },
+
+  "rules": {
+    "ERR_NULL": {
+      "enabled": true,
+      "severity": "ERROR",
+      "columns": ["id", "fecha", "cliente", "monto"]
+    },
+    "ERR_TYPE": {
+      "enabled": true,
+      "severity": "ERROR",
+      "numeric_columns": ["monto"]
+    },
+    "ERR_DATE": {
+      "enabled": true,
+      "severity": "ERROR",
+      "date_columns": ["fecha"],
+      "formats": ["%Y-%m-%d"]
+    },
+    "ERR_DUP": {
+      "enabled": true,
+      "severity": "ERROR",
+      "subset": ["id"]
+    }
+  },
+
+  "statistics": {
+    "value_column": "monto",
+    "min_valid_rows": 4,
+    "exclude_non_positive": true,
+    "exclude_rows_with_codes": ["ERR_TYPE"],
+    "iqr": {
+      "enabled": true,
+      "multiplier": 1.5
+    },
+    "zscore": {
+      "enabled": true,
+      "threshold": 3.0
+    }
+  }
+}

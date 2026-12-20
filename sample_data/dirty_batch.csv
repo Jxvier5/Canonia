@@ -1,0 +1,22 @@
+id,fecha,cliente,categoria,monto
+TX-101,2024-03-01,Ana Torres,Servicios,120
+TX-102,2024-03-02,Luis Pérez,Productos,150.5
+TX-103,2024-03-03,,Servicios,99
+TX-104,2024-03-04,Carlos Ruiz,Productos,210
+TX-105,2024-03-05,Elena Díaz,Servicios,
+TX-106,2024-03-06,Jorge Salas,Productos,abc
+TX-107,2024-13-45,Sofía Vega,Servicios,188
+TX-108,15/03/2024,Pedro Mora,Productos,142
+TX-104,2024-03-09,Carlos Ruiz,Productos,210
+TX-110,2024-03-10,Diego Rojas,Productos,-50
+TX-111,2024-03-11,Paula Ortiz,Servicios,0
+TX-112,2024-03-12,Andrés Silva,Productos,177
+TX-113,2024-03-13,Rosa León,Servicios,135
+TX-114,2024-03-14,Mario Cruz,Productos,165
+TX-115,2024-03-15,Julia Paz,Servicios,128
+TX-116,2024-03-16,Hugo Ramos,Productos,190
+TX-117,2024-03-17,Nora Vidal,Servicios,98000
+TX-118,2024-03-18,Iván Soto,Productos,155
+TX-119,,Lucía Reyes,Servicios,172
+TX-120,2024-03-20,Óscar Gil,Productos,148
+TX-121,2024-03-21,Marta Luna,Servicios,181
