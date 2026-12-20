@@ -1,0 +1,20 @@
+# Levantar todo con un solo comando:  docker compose up --build
+#
+# - Las variables se leen del archivo .env (copia de .env.example) o del entorno del host.
+# - ./rules se monta como volumen: edita rules/default_rules.json y el cambio se aplica
+#   en la siguiente petición, sin reconstruir ni reiniciar.
+services:
+  canonia:
+    build: .
+    image: canonia:latest
+    container_name: canonia
+    ports:
+      - "8000:8000"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      # Ruta DENTRO del contenedor (relativa a /app).
+      RULES_PATH: ${RULES_PATH:-rules/default_rules.json}
+    volumes:
+      - ./rules:/app/rules:ro
+    restart: unless-stopped
